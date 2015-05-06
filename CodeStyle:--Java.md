@@ -300,7 +300,7 @@
 [studio_style]: https://github.com/ogaclejapan/android-code-styles/blob/master/codestyles/AndroidStudioStyle.xml
 [studio_style_import_layout]: https://github.com/ogaclejapan/android-code-styles/blob/master/codestyles/AndroidStudioStyle.xml#L7-28
 [modern_style]: https://github.com/ogaclejapan/android-code-styles/blob/master/codestyles/AndroidModernStyle.xml
-[modern_style_import_layout]:  https://github.com/ogaclejapan/android-code-styles/blob/master/codestyles/AndroidModernStyle.xml#L7-28
+[modern_style_import_layout]:  https://github.com/ogaclejapan/android-code-styles/blob/master/codestyles/AndroidModernStyle.xml#L19-40
 [platform_style]: https://github.com/ogaclejapan/android-code-styles/blob/master/codestyles/AndroidPlatformStyle.xml
 [platform_style_import_layout]: https://github.com/ogaclejapan/android-code-styles/blob/master/codestyles/AndroidPlatformStyle.xml#L18-40
 [square_java_code_style_repo]: https://github.com/square/java-code-styles
