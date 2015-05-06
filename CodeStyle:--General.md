@@ -1,4 +1,4 @@
-# 'General' Code Style
+# General Code Style
 
 |  | [Studio][studio_style] | [Platform][platform_style] | [Modern][modern_style] | Square |
 |:---|:---:|:---:|:---:|:---:|
