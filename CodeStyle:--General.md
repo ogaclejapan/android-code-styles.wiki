@@ -1,5 +1,7 @@
 # General Code Style
 
+*The [Square's Android code style][square_java_code_style_repo] I have added as a reference.*
+
 |  | [Studio][studio_style] | [Platform][platform_style] | [Modern][modern_style] | Square |
 |:---|:---:|:---:|:---:|:---:|
 | Line separator(for new files) | <sup><sub>System-Dependent | <sup><sub>System-Dependent | <sup><sub>System-Dependent | <sup><sub>System-Dependent  |
@@ -21,3 +23,4 @@
 [studio_style]: https://github.com/ogaclejapan/android-code-styles/blob/master/codestyles/AndroidStudioStyle.xml
 [modern_style]: https://github.com/ogaclejapan/android-code-styles/blob/master/codestyles/AndroidModernStyle.xml
 [platform_style]: https://github.com/ogaclejapan/android-code-styles/blob/master/codestyles/AndroidPlatformStyle.xml
+[square_java_code_style_repo]: https://github.com/square/java-code-styles
