@@ -47,7 +47,7 @@
 |:---|:---:|:---:|:---:|:---:|
 | Use custom formatting settings for Android XML files | [x] | [ ] | [x] | [x] |
 | **AndroidManifest.xml** | - | - | - | - |
-| Wrap attributes | Wrap always | Wrap always | | Wrap always |
+| Wrap attributes | Wrap always | | Wrap always | Wrap always |
 | Insert line break before first attribute | [x] |  | [x] | [x] |
 | Insert line break after last attribute | [ ] |  | [x] | [x] |
 | Group tags with the same name | [x] |  | [x] | [x] |
