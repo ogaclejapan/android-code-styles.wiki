@@ -52,7 +52,7 @@
 | Insert line break after last attribute | [ ] |  | [x] | [x] |
 | Group tags with the same name | [x] |  | [x] | [x] |
 | **Value Resource Files and Selectors** | - | - | - | - |
-| Wrap attributes | Do not wrap | | Wrap if long | Wrap always |
+| Wrap attributes | Do not wrap | | Do not wrap | Wrap always |
 | Insert line breaks around style declaration | [x] |  | [x] | [x] |
 | **Layout Files** | - | - | - | - |
 | Wrap attributes | Wrap always | | Wrap always | Wrap always |
