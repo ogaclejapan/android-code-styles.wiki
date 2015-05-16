@@ -188,7 +188,7 @@
 | ':' signs on next line | [ ] | [ ] | [ ] | [ ] |
 | **Enum constants** | Do not wrap | Do not wrap | Do not wrap | Do not wrap |
 | **Class annotations** | Wrap always | Wrap always | Wrap always | Wrap if long |
-| **Method annotations** | Wrap always | Wrap always | Wrap if long | Wrap if long |
+| **Method annotations** | Wrap always | Wrap always | Wrap always | Wrap if long |
 | **Field annotations** | Wrap always | Wrap always | Wrap if long | Wrap if long |
 | Do not wrap after single annotation | [ ] | [ ] | [ ] | [ ] |
 | **Parameter annotations** | Do not wrap | Do not wrap | Wrap if long | Wrap if long |
