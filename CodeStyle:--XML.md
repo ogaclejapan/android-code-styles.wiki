@@ -10,7 +10,7 @@
 | └ Smart tabs | [ ] | [ ] | [ ] | [ ] |
 | Tab size | 4 | 4 | 2 | 2 |
 | Indent | 4 | 4 | 2 | 2 |
-| Continuation indent | 4 | 8 | 4 | 4 |
+| Continuation indent | 4 | 8 | 2 | 4 |
 | Keep indents on empty lines | [ ] | [ ] | [ ] | [ ] |
 
 > Other:
