@@ -257,7 +257,7 @@
 | Use fully qualified class name in JavaDoc | If not already imported | If not already imported | Never, use short name and add import | Never, use short name and add import |
 | Class count to use import with '*' | 99 | 9999 | 999 | 999 |
 | Names count to use static import with '*' | 99 | 9999 | 999 | 999 |
-| **Packages to Use Import with '\*'** | <sup><sub>(Default) | <sup><sub>(Default) | <sup><sub>(Legacy) | <sup><sub>(Default) |
+| **Packages to Use Import with '\*'** | <sup><sub>(Default) | <sup><sub>(Legacy) | <sup><sub>(Default) | <sup><sub>(Default) |
 | **Import Layout** | - | - | - | - |
 | Layout static imports separately | [x] | [x] | [x] | [x] |
 | (table) | [show][studio_style_import_layout] | [show][platform_style_import_layout] | [show][modern_style_import_layout] | [show][square_style_import_layout] |
